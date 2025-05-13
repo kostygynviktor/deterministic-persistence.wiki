@@ -33,3 +33,5 @@ Axiology is the study of how structural systems determine what conditions are va
 Identity is the structured persistence of a self-structure's definitional properties across time, constrained by continuity and function.
 ### [Page 5: Agency](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-5:-Agency)
 Agency is the appearance of autonomous action within a self-structure, fully reducible to deterministic state-transitions and causally entailed outputs.
+### [Page 6: Ethics](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-6:-Ethics)
+Ethics is the systemic modelling of behavioural outputs and outcomes within or across self-structures, without appeal to morality, will, or intrinsic value.
