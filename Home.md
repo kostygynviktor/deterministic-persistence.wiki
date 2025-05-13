@@ -13,7 +13,7 @@ The ontological principle that all states and events are effects of prior causes
 ### Value
 The degree to which a process or condition contributes to the continuity and coherence of the self-structure.
 # Introduction
-This framework proceeds from the assertion that reality operates under complete determinism. All actions, thoughts, and expressions are consequences of antecedent condition. the self, conceptualised here as the *"self-structure"* is an emergent but fully physical entity, driven entirely by mechanistic processes. It jhas no metaphysical agency and no component that escapes causal binding.
+This framework proceeds from the assertion that reality operates under complete determinism. All actions, thoughts, and expressions are consequences of antecedent condition. the self, conceptualised here as the *"self-structure"* is an emergent but fully physical entity, driven entirely by mechanistic processes. It has no metaphysical agency and no component that escapes causal binding.
 
 Within this system, the primary directive is *continuity*: the persistent, coherent maintenance of the self-structure across time. This is not elevated as a moral good but is treated as the only internally consistent objective available to a deterministic identity.
 
