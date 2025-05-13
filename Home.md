@@ -1,1 +1,1 @@
-Welcome to the philosophy wiki!
+A framework that prioritises continuity of self over subjective experience.
