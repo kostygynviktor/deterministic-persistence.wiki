@@ -27,3 +27,5 @@ This philosophy does not pursue fulfilment, happiness, or meaning. It rejects ty
 Ontology refers to the foundational examination of what exists—specifically, what constitutes the self-structure and its environment.
 ### [Page 2: Epistemology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-2:-Epistemology)
 Epistemology concerns how knowledge is produced and validated within the self-structure.
+### [Page 3: Axiology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-3:-Axiology)
+Axiology is the study of how structural systems determine what conditions are valuable, where value is defined solely by contribution to the continuity of the self-structure.
