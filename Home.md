@@ -22,3 +22,8 @@ Within this system, the primary directive is *continuity*: the persistent, coher
 There is no specific appeal to transcendence. The immediate self ends where its structure ends. Preservation of the self-structure, and nothing beyond, defines the scope and direction of rational continuing existence.
 
 This philosophy does not pursue fulfilment, happiness, or meaning. It rejects typical qualia-driven goals. It asserts only this: the self-structure, understood correctly, has one coherent path, to remain.
+# Pages
+### [Page 1: Ontology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-1:-Ontology)
+Ontology refers to the foundational examination of what exists—specifically, what constitutes the self-structure and its environment.
+### [Page 2: Epistemology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-2:-Epistemology)
+Epistemology concerns how knowledge is produced and validated within the self-structure.
