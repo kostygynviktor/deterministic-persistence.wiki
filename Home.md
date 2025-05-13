@@ -1,1 +1,24 @@
 A framework that prioritises continuity of self over subjective experience.
+# Terminology
+### Self-structure
+The complete physical and cognitive system that constitutes an individual identity, defined by function and continuity.
+### Continuity
+The ongoing preservation of the self-structure’s identity-state across time without degradation of its core functional properties.
+### Subjective Experience
+Internally emergent qualic phenomena (e.g. emotions, sensations, impressions) arising within the self-structure.
+### Emotion
+A subclass of subjective experience representing non-authoritative outputs reflecting internal states.
+### Determinism
+The ontological principle that all states and events are effects of prior causes, with no exception for agency, cognition, or choice.
+### Value
+The degree to which a process or condition contributes to the continuity and coherence of the self-structure.
+# Introduction
+This framework proceeds from the assertion that reality operates under complete determinism. All actions, thoughts, and expressions are consequences of antecedent condition. the self, conceptualised here as the *"self-structure"* is an emergent but fully physical entity, driven entirely by mechanistic processes. It jhas no metaphysical agency and no component that escapes causal binding.
+
+Within this system, the primary directive is *continuity*: the persistent, coherent maintenance of the self-structure across time. This is not elevated as a moral good but is treated as the only internally consistent objective available to a deterministic identity.
+
+*Subjective experience*, while causally real, holds no evaluative privilege. It may inform but not define. *Emotion*, a subset of this experience, is a signal layer, useful for internal diagnostics but never to be mistaken for command or justification.
+
+There is no specific appeal to transcendence. The immediate self ends where its structure ends. Preservation of the self-structure, and nothing beyond, defines the scope and direction of rational continuing existence.
+
+This philosophy does not pursue fulfilment, happiness, or meaning. It rejects typical qualia-driven goals. It asserts only this: the self-structure, understood correctly, has one coherent path, to remain.
