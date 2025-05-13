@@ -31,3 +31,5 @@ Epistemology concerns how knowledge is produced and validated within the self-st
 Axiology is the study of how structural systems determine what conditions are valuable, where value is defined solely by contribution to the continuity of the self-structure.
 ### [Page 4: Identity](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-4:-Identity)
 Identity is the structured persistence of a self-structure's definitional properties across time, constrained by continuity and function.
+### [Page 5: Agency](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-5:-Agency)
+Agency is the appearance of autonomous action within a self-structure, fully reducible to deterministic state-transitions and causally entailed outputs.
