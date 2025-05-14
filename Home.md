@@ -41,3 +41,5 @@ Stability is the condition in which a self-structure maintains its continuity wi
 Time is the unidirectional axis of state transition in which all causal structures operate, preserving continuity only through persistent configuration under transformation.
 ### [Page 9: Memory](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-9:-Memory)
 Memory is the internal preservation of structured state-data, enabling a self-structure to maintain coherence across time by referencing and adapting to its own prior configurations.
+### [Page 10: Narrative](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-10:-Narrative)
+Narrative is the emergent compression of sequential memory and perceptual data into a causally plausible model of identity, history, and coherence.
