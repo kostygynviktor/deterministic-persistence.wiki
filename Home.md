@@ -35,3 +35,5 @@ Identity is the structured persistence of a self-structure's definitional proper
 Agency is the appearance of autonomous action within a self-structure, fully reducible to deterministic state-transitions and causally entailed outputs.
 ### [Page 6: Ethics](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-6:-Ethics)
 Ethics is the systemic modelling of behavioural outputs and outcomes within or across self-structures, without appeal to morality, will, or intrinsic value.
+### [Page 7: Stability](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-7:-Stability)
+Stability is the condition in which a self-structure maintains its continuity without internal degradation or external disruption sufficient to alter identity-state.
