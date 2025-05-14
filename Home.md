@@ -39,3 +39,5 @@ Ethics is the systemic modelling of behavioural outputs and outcomes within or a
 Stability is the condition in which a self-structure maintains its continuity without internal degradation or external disruption sufficient to alter identity-state.
 ### [Page 8: Time](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-8:-Time)
 Time is the unidirectional axis of state transition in which all causal structures operate, preserving continuity only through persistent configuration under transformation.
+### [Page 9: Memory](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-9:-Memory)
+Memory is the internal preservation of structured state-data, enabling a self-structure to maintain coherence across time by referencing and adapting to its own prior configurations.
