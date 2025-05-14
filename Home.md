@@ -37,3 +37,5 @@ Agency is the appearance of autonomous action within a self-structure, fully red
 Ethics is the systemic modelling of behavioural outputs and outcomes within or across self-structures, without appeal to morality, will, or intrinsic value.
 ### [Page 7: Stability](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-7:-Stability)
 Stability is the condition in which a self-structure maintains its continuity without internal degradation or external disruption sufficient to alter identity-state.
+### [Page 8: Time](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-8:-Time)
+Time is the unidirectional axis of state transition in which all causal structures operate, preserving continuity only through persistent configuration under transformation.
