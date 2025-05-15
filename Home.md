@@ -49,3 +49,5 @@ Coherence is the structural alignment of internal processes, memory, and action 
 Prediction is the self-structure's active modelling of future states based on prior causal information.
 ### [Page 13: Attention](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-13:-Attention)
 Attention is the self-structure's mechanism for prioritising informational intake and internal processing based on predicted relevance to continuity and coherence.
+### [Page 14: Decision](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-14:-Decision)
+Decision is the emergent resolution of competing predictive configurations within the self-structure, producing behaviour that maximises coherence under deterministic constraint.
