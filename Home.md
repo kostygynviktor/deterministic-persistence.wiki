@@ -23,23 +23,23 @@ There is no specific appeal to transcendence. The immediate self ends where its 
 
 This philosophy does not pursue fulfilment, happiness, or meaning. It rejects typical qualia-driven goals. It asserts only this: the self-structure, understood correctly, has one coherent path, to remain.
 # Pages
-### [Page  1: Ontology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--1:-Ontology)
+### [Page 1: Ontology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--1:-Ontology)
 Ontology refers to the foundational examination of what exists—specifically, what constitutes the self-structure and its environment.
-### [Page  2: Epistemology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--2:-Epistemology)
+### [Page 2: Epistemology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--2:-Epistemology)
 Epistemology concerns how knowledge is produced and validated within the self-structure.
-### [Page  3: Axiology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--3:-Axiology)
+### [Page 3: Axiology](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--3:-Axiology)
 Axiology is the study of how structural systems determine what conditions are valuable, where value is defined solely by contribution to the continuity of the self-structure.
-### [Page  4: Identity](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--4:-Identity)
+### [Page 4: Identity](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--4:-Identity)
 Identity is the structured persistence of a self-structure's definitional properties across time, constrained by continuity and function.
-### [Page  5: Agency](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--5:-Agency)
+### [Page 5: Agency](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--5:-Agency)
 Agency is the appearance of autonomous action within a self-structure, fully reducible to deterministic state-transitions and causally entailed outputs.
-### [Page  6: Ethics](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--6:-Ethics)
+### [Page 6: Ethics](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--6:-Ethics)
 Ethics is the systemic modelling of behavioural outputs and outcomes within or across self-structures, without appeal to morality, will, or intrinsic value.
-### [Page  7: Stability](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--7:-Stability)
+### [Page 7: Stability](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--7:-Stability)
 Stability is the condition in which a self-structure maintains its continuity without internal degradation or external disruption sufficient to alter identity-state.
-### [Page  8: Time](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--8:-Time)
+### [Page 8: Time](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--8:-Time)
 Time is the unidirectional axis of state transition in which all causal structures operate, preserving continuity only through persistent configuration under transformation.
-### [Page  9: Memory](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--9:-Memory)
+### [Page 9: Memory](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page--9:-Memory)
 Memory is the internal preservation of structured state-data, enabling a self-structure to maintain coherence across time by referencing and adapting to its own prior configurations.
 ### [Page 10: Narrative](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-10:-Narrative)
 Narrative is the emergent compression of sequential memory and perceptual data into a causally plausible model of identity, history, and coherence.
