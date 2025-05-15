@@ -51,3 +51,5 @@ Prediction is the self-structure's active modelling of future states based on pr
 Attention is the self-structure's mechanism for prioritising informational intake and internal processing based on predicted relevance to continuity and coherence.
 ### [Page 14: Decision](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-14:-Decision)
 Decision is the emergent resolution of competing predictive configurations within the self-structure, producing behaviour that maximises coherence under deterministic constraint.
+### [Page 15: Action](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-15:-Action)
+Actions is the outward expression of internal resolution, the mechanistic discharge of structural determinations into the external environment.
