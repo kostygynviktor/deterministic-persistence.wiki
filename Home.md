@@ -43,3 +43,5 @@ Time is the unidirectional axis of state transition in which all causal structur
 Memory is the internal preservation of structured state-data, enabling a self-structure to maintain coherence across time by referencing and adapting to its own prior configurations.
 ### [Page 10: Narrative](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-10:-Narrative)
 Narrative is the emergent compression of sequential memory and perceptual data into a causally plausible model of identity, history, and coherence.
+### [Page 11: Coherence](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-11:-Coherence)
+Coherence is the structural alignment of internal processes, memory, and action such that the self-structure remains causally legible, internally non-contradictory, and operationally stable across time.
