@@ -47,3 +47,5 @@ Narrative is the emergent compression of sequential memory and perceptual data i
 Coherence is the structural alignment of internal processes, memory, and action such that the self-structure remains causally legible, internally non-contradictory, and operationally stable across time.
 ### [Page 12: Prediction](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-12:-Prediction)
 Prediction is the self-structure's active modelling of future states based on prior causal information.
+### [Page 13: Attention](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-12:-Attention)
+Attention is the self-structure's mechanism for prioritising informational intake and internal processing based on predicted relevance to continuity and coherence.
