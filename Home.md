@@ -59,3 +59,5 @@ Adaptation is the structural incorporation of environmental feedback, altering f
 Interfacing is the causal contact between self-structures, wherein outputs of one structure become inputs for another, forming systemic feedback loops beyond the individual.
 ### [Page 18: Systems](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-18:-Systems)
 A system is a stable, recursive configuration of interfacing self-structures and environmental mechanisms that produce predictable influence over time.
+### [Page 19: Resistance](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-19:-Resistance)
+Resistance is the exertion of structural constrain against external pressures that threaten the continuity or coherence of the self-structure.
