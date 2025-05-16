@@ -56,3 +56,4 @@ Actions is the outward expression of internal resolution, the mechanistic discha
 ### [Page 16: Adaptation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-16:-Adaptation)
 Adaptation is the structural incorporation of environmental feedback, altering future internal states to maintain systemic coherence under changing conditions.
 ### [Page 17: Interfacing](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-17:-Interfacing)
+Interfacing is the causal contact between self-structures, wherein outputs of one structure become inputs for another, forming systemic feedback loops beyond the individual.
