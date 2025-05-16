@@ -55,3 +55,4 @@ Decision is the emergent resolution of competing predictive configurations withi
 Actions is the outward expression of internal resolution, the mechanistic discharge of structural determinations into the external environment.
 ### [Page 16: Adaptation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-16:-Adaptation)
 Adaptation is the structural incorporation of environmental feedback, altering future internal states to maintain systemic coherence under changing conditions.
+### [Page 17: Interfacing](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-17:-Interfacing)
