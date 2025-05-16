@@ -53,3 +53,5 @@ Attention is the self-structure's mechanism for prioritising informational intak
 Decision is the emergent resolution of competing predictive configurations within the self-structure, producing behaviour that maximises coherence under deterministic constraint.
 ### [Page 15: Action](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-15:-Action)
 Actions is the outward expression of internal resolution, the mechanistic discharge of structural determinations into the external environment.
+### [Page 16: Adaptation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-16:-Adaptation)
+Adaptation is the structural incorporation of environmental feedback, altering future internal states to maintain systemic coherence under changing conditions.
