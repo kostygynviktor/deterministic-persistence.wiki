@@ -65,3 +65,5 @@ Resistance is the exertion of structural constrain against external pressures th
 Isolation is the minimisation or cessation of interfacing with external systems, agents, and inputs to preserve or stabilise the self-structure.
 ### [Page 21: Reconstitution](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-21:-Reconstitution)
 Reconstitution is the causal reassembly or reinforcement of a degraded or incoherent self-structure, restoring continuity and coherence without reverting to prior identity states.
+### [Page 22: Orientation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-22:-Orientation)
+Orientation is the recalibrated alignment of he self-structure toward its environment and internal processes after reconstitution, enabling purposeful interface without incoherence.
