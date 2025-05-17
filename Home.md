@@ -63,3 +63,5 @@ A system is a stable, recursive configuration of interfacing self-structures and
 Resistance is the exertion of structural constrain against external pressures that threaten the continuity or coherence of the self-structure.
 ### [Page 20: Isolation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-20:-Isolation)
 Isolation is the minimisation or cessation of interfacing with external systems, agents, and inputs to preserve or stabilise the self-structure.
+### [Page 21: Reconstitution](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-21:-Reconstitution)
+Reconstitution is the causal reassembly or reinforcement of a degraded or incoherent self-structure, restoring continuity and coherence without reverting to prior identity states.
