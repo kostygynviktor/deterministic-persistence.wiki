@@ -67,3 +67,5 @@ Isolation is the minimisation or cessation of interfacing with external systems,
 Reconstitution is the causal reassembly or reinforcement of a degraded or incoherent self-structure, restoring continuity and coherence without reverting to prior identity states.
 ### [Page 22: Orientation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-22:-Orientation)
 Orientation is the recalibrated alignment of he self-structure toward its environment and internal processes after reconstitution, enabling purposeful interface without incoherence.
+### [Page 23: Sustainment](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-23:-Sustainment)
+Sustainment is the ongoing, active maintenance of the self-structure's coherence and continuity through structural vigilance, adaptive calibration, and system integrity management.
