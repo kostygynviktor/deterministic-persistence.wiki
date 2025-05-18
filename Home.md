@@ -71,3 +71,5 @@ Orientation is the recalibrated alignment of he self-structure toward its enviro
 Sustainment is the ongoing, active maintenance of the self-structure's coherence and continuity through structural vigilance, adaptive calibration, and system integrity management.
 ### [Page 24: Convergence](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-24:-Convergence)
 Convergence refers to the process by which disparate or conflicting structural elements are progressively aligned to preserve systemic coherence and operational integrity.
+### [Page 25: Regulation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-25:-Regulation)
+Regulation is the internal management of system activity to preserve coherence within acceptable bounds.
