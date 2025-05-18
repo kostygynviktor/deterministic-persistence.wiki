@@ -73,3 +73,23 @@ Sustainment is the ongoing, active maintenance of the self-structure's coherence
 Convergence refers to the process by which disparate or conflicting structural elements are progressively aligned to preserve systemic coherence and operational integrity.
 ### [Page 25: Regulation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-25:-Regulation)
 Regulation is the internal management of system activity to preserve coherence within acceptable bounds.
+### [Page 26: Reciprocity](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-26:-Reciprocity)  
+Reciprocity describes the structured exchange between entities where mutual influence maintains system balance and coherence.
+### [Page 27: Dependency](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-27:-Dependency)  
+Dependency captures the necessity of interconnected systems to rely on one another for function, coherence, and persistence.
+### [Page 28: Negotiation](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-28:-Negotiation)  
+Negotiation is the active reconciliation of tensions across boundaries of difference, allowing systems to remain aligned without uniformity.
+### [Page 29: Trust](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-29:-Trust)  
+Trust is the predictive allowance of exposure within a system, where risk is accepted on the basis of perceived reliability.
+### [Page 30: Culture](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-30:-Culture)  
+Culture is sustained coherence distributed across time and agents, embedding orientation, ethics, and memory into shared patterns.
+### [Page 31: Language](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-31:-Language)  
+Language is a structured interface for transmitting coherence between agents, enabling abstraction, compression, and continuity.
+### [Page 32: Myth](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-32:-Myth)  
+Myth is a generative narrative that consolidates coherence over time, encoding values and identity in storied form.
+### [Page 33: Ritual](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-33:-Ritual)  
+Ritual is a recurring behavior that stabilizes coherence through repetition, symbol, and anchoring within temporal cycles.
+### [Page 34: Authority](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-34:-Authority)  
+Authority is the sanctioned force that defines and enforces coherence within a system, establishing order and limiting entropy.
+### [Page 35: Meaning](https://github.com/kostygynviktor/deterministic-persistence/wiki/Page-35:-Meaning)  
+Meaning is the internal recognition of aligned coherence, where value emerges through pattern, purpose, and persistence.
